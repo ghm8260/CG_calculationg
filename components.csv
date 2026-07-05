@@ -1,0 +1,48 @@
+﻿Name,Mass_kg,x_m,y_m,z_m
+Avionic,,,,
+FC,0.1,0,0,0
+GPS,0.2,0,0.2,0
+PMU,0.1,0,0,0.1
+Receiver,0.1,0,-0.2,0
+Receiver Antenna,0.1,,,
+Telemtery,0.3,0.2,0.4,0
+GPS Antenna,0.4,0,0.4,0
+Battery,1,0,0,0.5
+BEC,0.1,,,
+Camera,0.6,0.2,0,0.3
+Lidar,0.2,,,
+Optical flow,0.1,,,
+Servo motor,0.2,,,
+DC motor,0.3,,,
+I2C distribution,0.2,,,
+LED,0.01,,,
+airspeed ,0.02,,,
+HUB,0.1,,,
+SBC,0.3,,,
+KCMVP,0.2,,,
+Propulsion system,,,,
+Motor1,0.6,1,1,0
+Motor2,0.6,1,-1,0
+Motor3,0.6,-1,1,0
+Motor4,0.6,-1,-1,0
+ESC1,0.1,0.5,0.5,0
+ESC2,0.1,0.5,-0.5,0
+ESC3,0.1,-0.5,0.5,0
+ESC4,0.1,-0.5,-0.5,0
+Propeller1,0.2,1,1,0
+Propeller2,0.2,1,-1,0
+Propeller3,0.2,-1,1,0
+Propeller4,0.2,-1,-1,0
+Prop adaptor,0.2,,,
+CNC,,,,
+Carbon plate,3,,,
+AL plate,2,,,
+MG plate,1,,,
+CNC(AL),0.5,,,
+CNC(ST),,,,
+CNC(POM),0.2,,,
+Folding kit,0.5,,,
+Lock holder,0.05,,,
+LED cover,0.02,,,
+Hinge,,,,
+Carbon pipe,0.05,,,
